@@ -262,6 +262,7 @@ function initDiagram(){
 
 function openProject(id){
   const p = byId(id); if(!p) return;
+  dlg.dataset.pid = id;
   const links = (p.links || []).filter(l => l.url).map(l => `<a class="btn primary" target="_blank" rel="noopener" href="${l.url}">${l.label} ↗</a>`).join('');
   const head = `<span class="tags">${(p.tags || [p.cat]).map(c => `<span class="tag">${CATS[c]}</span>`).join('')}</span><h3 id="dlg-t">${p.title}</h3>${p.summary.split('\n\n').map(t => `<p>${t}</p>`).join('')}`;
   const facts = p.facts ? `<div class="metrics dlg-metrics">${p.facts.map(f => `<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>` : '';
@@ -318,3 +319,33 @@ $('#theme').addEventListener('click', () => {
   root.dataset.theme = next;
   try{ localStorage.setItem('ac-theme', next); }catch(e){}
 });
+
+/* ---------- Analytics: custom events for Umami (no-op if the script is blocked or missing) ---------- */
+(function(){
+  const track = (name, data) => { try { if(window.umami && typeof umami.track === 'function') umami.track(name, Object.assign({ lang: LANG }, data || {})); } catch(e){} };
+  const sectionOf = el => { const s = el.closest('section[id], header, footer, dialog'); return s ? (s.id || s.tagName.toLowerCase()) : 'hero'; };
+  document.addEventListener('click', e => {
+    const el = e.target.closest('a, button, .card[data-id]'); if(!el) return;
+    const from = sectionOf(el);
+    if(el.matches('[data-cv]')) return track('cv-download', { from });
+    if(el.id === 'mail-c') return track('contact-copy-email');
+    if(el.matches('a[href^="mailto:"]')) return track('contact-email', { from });
+    if(el.matches('a[href*="linkedin.com"]')) return track('contact-linkedin', { from });
+    if(el.matches('.lang button')) return track('language', { to: el.dataset.lang });
+    if(el.id === 'theme') return track('theme');
+    if(el.matches('.gtab')) return track('projects-tab', { group: el.dataset.g });
+    if(el.matches('[data-group]')) return track('journey-cta', { group: el.dataset.group });
+    if(el.id === 'jprev' || el.id === 'jnext') return track('journey-arrow', { dir: el.id === 'jnext' ? 'next' : 'prev' });
+    if(el.matches('[data-open], .card[data-id]')) return track('project-open', { project: el.dataset.open || el.dataset.id, from });
+    if(el.matches('a[target="_blank"]') && el.closest('#dlg')) return track('project-link', { project: dlg.dataset.pid || '', link: el.textContent.replace('↗','').trim() });
+    if(el.matches('a[target="_blank"]')) return track('external-link', { url: el.href, from });
+  }, true);
+  /* How far down the page people get: one event per section, the first time it is seen */
+  if('IntersectionObserver' in window){
+    const seen = new Set();
+    const io = new IntersectionObserver(es => es.forEach(en => {
+      if(en.isIntersecting && !seen.has(en.target.id)){ seen.add(en.target.id); track('section-view', { section: en.target.id }); io.unobserve(en.target); }
+    }), { threshold: 0.35 });
+    $$('section[id]').forEach(s => io.observe(s));
+  }
+})();
