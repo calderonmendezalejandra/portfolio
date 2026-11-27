@@ -143,7 +143,7 @@ const STOPS = [
   { tag:'Currently', state:'now', title:'Final thesis', icon:'pen', img:'j-wechat.jpg', pos:'50% 50%',
     text:'Finishing my thesis on WeChat as a super app: the technology, business model and Mini Program ecosystem behind an app used by 1.2 billion people, its social impact and why the West has no equivalent.', chips:['Platform analysis','Business models','Mini Programs'] },
   { tag:'Next', state:'next', when:'Available now', where:'Madrid · open to relocation', title:'Data and processes, close to the operation', icon:'arrow', img:'j-next.jpg', pos:'50% 22%',
-    text:'Next, I want to use data to improve real operations: understanding how a process works, measuring it with SQL and Power BI, and finding where time or quality is lost. I am especially drawn to supply chain and international projects, above all between China and Europe.', chips:['Process improvement','Data analysis','SQL','Power BI'] }
+    text:'Next, I want to use data to improve real operations: understanding how a process works, measuring it with SQL and Power BI, and finding where time or quality is lost. Over time, I see myself bringing that to international projects.', chips:['Process improvement','Data analysis','SQL','Power BI'] }
 ];
 
 const TOOLKIT = [

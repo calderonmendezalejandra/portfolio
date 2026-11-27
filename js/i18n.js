@@ -171,7 +171,7 @@ const ES = {
     { tag:'Actualmente', title:'Trabajo de fin de grado',
       text:'Termino mi TFG sobre WeChat como super app: la tecnología, el modelo de negocio y el ecosistema de miniprogramas de una app que usan 1.200 millones de personas, su impacto social y por qué en Occidente no hay un equivalente.', chips:['Análisis de plataformas','Modelos de negocio','Miniprogramas'] },
     { tag:'Siguiente', when:'Disponible ya', where:'Madrid · disponible para mudarme', title:'Datos y procesos, cerca de la operación',
-      text:'Ahora quiero usar los datos para mejorar operaciones reales: entender cómo funciona un proceso, medirlo con SQL y Power BI, y encontrar dónde se pierde tiempo o calidad. Me atrae especialmente la cadena de suministro y los proyectos internacionales, sobre todo entre China y Europa.', chips:['Mejora de procesos','Análisis de datos','SQL','Power BI'] }
+      text:'Ahora quiero usar los datos para mejorar operaciones reales: entender cómo funciona un proceso, medirlo con SQL y Power BI, y encontrar dónde se pierde tiempo o calidad. Con el tiempo, me veo llevando eso a proyectos internacionales.', chips:['Mejora de procesos','Análisis de datos','SQL','Power BI'] }
   ],
   journey: {
     chips:['URJC','Shenzhen University','Proyectos URJC','Bosch','TFG WeChat','Lo siguiente'],
