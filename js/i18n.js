@@ -14,7 +14,7 @@ const UI = {
   en: {
     'nav.work':'Work','nav.projects':'Projects','nav.journey':'Journey','nav.toolkit':'Toolkit','nav.contact':'Contact',
     'skip':'Skip to content','theme':'Switch light or dark theme',
-    'hero.avail':'Open to junior roles in tech consulting, business and data',
+    'hero.avail':'Open to junior roles in operations, process improvement, business and data',
     'hero.lead':'I build dashboards, web apps and process models that make a business <em>easier to see</em>.',
     'hero.sub':'Finishing my degree in Service Science, Management and Engineering at Universidad Rey Juan Carlos, with only my thesis defence left in April. I have internship experience at Bosch in Quality 4.0. I work between business and technology.',
     'hero.cta1':'See my work','hero.cta2':'Get in touch',
@@ -27,7 +27,7 @@ const UI = {
     'j.eyebrow':'My journey','j.title':'From a business degree to building things','j.sub':'Use the arrows (also on your keyboard) or drag the cards. Open a card to read that chapter.',
     'j.prev':'Previous chapter','j.next':'Next chapter','j.when':'When','j.where':'Where','j.chapter':'Chapter','j.of':'of',
     'tk.eyebrow':'Toolkit','tk.title':'What I work with','tk.sub':'From the data model to the screen, and the process around it.',
-    'c.eyebrow':'Contact','c.title':"Let's talk.",'c.text':'I am looking for junior roles where business and technology meet: consulting, business or data analysis, and cloud. Write to me or find me online.',
+    'c.eyebrow':'Contact','c.title':"Let's talk.",'c.text':'I am looking for junior roles where business, processes and technology meet: operations and process improvement, business or data analysis, and consulting. Write to me or find me online.',
     'c.copy':'Copy email','c.copied':'Copied',
     'foot.built':'Built with HTML, CSS and JavaScript · Hosted on AWS (S3 + CloudFront)',
     'dlg.close':'Close ✕','dlg.did':'What I did','dlg.tools':'Tools','dlg.full':'Open full screen ↗',
@@ -37,7 +37,7 @@ const UI = {
   es: {
     'nav.work':'Casos','nav.projects':'Proyectos','nav.journey':'Recorrido','nav.toolkit':'Herramientas','nav.contact':'Contacto',
     'skip':'Saltar al contenido','theme':'Cambiar entre tema claro y oscuro',
-    'hero.avail':'Disponible para puestos junior en consultoría, negocio y datos',
+    'hero.avail':'Disponible para puestos junior en operaciones, mejora de procesos, negocio y datos',
     'hero.lead':'Creo dashboards, aplicaciones web y modelos de procesos que hacen que un negocio <em>se vea con claridad</em>.',
     'hero.sub':'Termino el grado en Ciencia, Gestión e Ingeniería de Servicios en la Universidad Rey Juan Carlos, a falta de presentar el TFG en abril. Tengo experiencia en prácticas en Bosch, en Quality 4.0. Trabajo entre el negocio y la tecnología.',
     'hero.cta1':'Ver mi trabajo','hero.cta2':'Hablemos',
@@ -50,7 +50,7 @@ const UI = {
     'j.eyebrow':'Mi recorrido','j.title':'Del negocio a la tecnología','j.sub':'Usa las flechas (también las del teclado) o arrastra las tarjetas. Abre una para leer esa etapa.',
     'j.prev':'Etapa anterior','j.next':'Etapa siguiente','j.when':'Cuándo','j.where':'Dónde','j.chapter':'Etapa','j.of':'de',
     'tk.eyebrow':'Herramientas','tk.title':'Con qué trabajo','tk.sub':'Del modelo de datos a la pantalla, y el proceso que hay alrededor.',
-    'c.eyebrow':'Contacto','c.title':'Hablemos.','c.text':'Busco un puesto junior donde se crucen el negocio y la tecnología: consultoría, análisis de negocio o de datos, y cloud. Escríbeme o encuéntrame en línea.',
+    'c.eyebrow':'Contacto','c.title':'Hablemos.','c.text':'Busco un puesto junior donde se crucen el negocio, los procesos y la tecnología: operaciones y mejora de procesos, análisis de negocio o de datos, y consultoría. Escríbeme o encuéntrame en línea.',
     'c.copy':'Copiar correo','c.copied':'Copiado',
     'foot.built':'Hecha con HTML, CSS y JavaScript · Alojada en AWS (S3 + CloudFront)',
     'dlg.close':'Cerrar ✕','dlg.did':'Qué hice','dlg.tools':'Herramientas','dlg.full':'Abrir a pantalla completa ↗',
@@ -170,8 +170,8 @@ const ES = {
       text:'Participé en el desarrollo de Q-Alert, una aplicación de reclamaciones de calidad que redujo un 83 % el tiempo de las fases D1–D3 del 8D, y en el layout de una aplicación de Blocking & Fencing. Conecté los datos de la aplicación con Power BI y creé agentes de IA con Copilot Studio.' },
     { tag:'Actualmente', title:'Trabajo de fin de grado',
       text:'Termino mi TFG sobre WeChat como super app: la tecnología, el modelo de negocio y el ecosistema de miniprogramas de una app que usan 1.200 millones de personas, su impacto social y por qué en Occidente no hay un equivalente.', chips:['Análisis de plataformas','Modelos de negocio','Miniprogramas'] },
-    { tag:'Siguiente', when:'Disponible ya', where:'Madrid · disponible para mudarme', title:'Análisis de datos, cerca del negocio',
-      text:'Ahora quiero crecer como analista de datos: limpiar y modelar datos con SQL y Power Query, construir informes de Power BI con DAX y explicar qué dicen los números a quien toma las decisiones. Con el tiempo, me veo llevando eso a la consultoría y a proyectos internacionales.', chips:['Análisis de datos','SQL','Power BI','Python'] }
+    { tag:'Siguiente', when:'Disponible ya', where:'Madrid · disponible para mudarme', title:'Datos y procesos, cerca de la operación',
+      text:'Ahora quiero usar los datos para mejorar operaciones reales: entender cómo funciona un proceso, medirlo con SQL y Power BI, y encontrar dónde se pierde tiempo o calidad. Me atrae especialmente la cadena de suministro y los proyectos internacionales, sobre todo entre China y Europa.', chips:['Mejora de procesos','Análisis de datos','SQL','Power BI'] }
   ],
   journey: {
     chips:['URJC','Shenzhen University','Proyectos URJC','Bosch','TFG WeChat','Lo siguiente'],
